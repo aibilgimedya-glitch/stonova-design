@@ -1,0 +1,139 @@
+"use client";
+
+import { useState, useRef } from "react";
+import Image from "next/image";
+import Link from "next/link";
+
+const WA = "905322906107";
+
+const PRODUCTS = [
+  { id: "wave-vertical", label: "Wave Vertical Panel", thumb: "/products/safform/panel-fasetali.jpg" },
+  { id: "diamond-plate", label: "Diamond Plate Panel", thumb: "/products/catalog/dp-01-diamond-plate-closeup.jpg" },
+  { id: "urban-grid", label: "Urban Grid Perde", thumb: "/products/catalog/ug-01-ten-closeup.jpg" },
+  { id: "yuvarlak-saksi", label: "Yuvarlak Beton Saksı", thumb: "/products/yuvarlak-saksi.jpg" },
+  { id: "kup-sehpa", label: "Küp Beton Sehpa", thumb: "/products/safform/kup-sehpa.jpg" },
+  { id: "forma-sink", label: "Forma Sink Lavabo", thumb: "/products/catalog/fs-01-vintage-acikgri.jpg" },
+];
+
+export default function MekandaGor() {
+  const [room, setRoom] = useState<string | null>(null);
+  const [productId, setProductId] = useState<string>("");
+  const [error, setError] = useState<string | null>(null);
+  const fileRef = useRef<HTMLInputElement>(null);
+
+  function onFile(e: React.ChangeEvent<HTMLInputElement>) {
+    const f = e.target.files?.[0];
+    if (!f) return;
+    if (f.size > 8 * 1024 * 1024) {
+      setError("Fotoğraf çok büyük (max 8MB). Daha küçük bir görsel seç.");
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = () => {
+      setRoom(reader.result as string);
+      setError(null);
+    };
+    reader.readAsDataURL(f);
+  }
+
+  const selected = PRODUCTS.find((p) => p.id === productId);
+
+  const waText = encodeURIComponent(
+    selected
+      ? `Merhaba, mekânımda "${selected.label}" ürününü görmek istiyorum. Odamın fotoğrafını gönderiyorum, mekânıma yerleştirip gösterebilir misiniz?`
+      : "Merhaba, mekânıma bir Stonova ürünü uygulamak istiyorum. Odamın fotoğrafını gönderiyorum, mekânıma yerleştirip gösterebilir misiniz?"
+  );
+
+  return (
+    <main className="mx-auto max-w-5xl px-6 py-20 sm:py-28">
+      <div className="mb-12 max-w-2xl">
+        <p className="mb-3 text-sm font-semibold uppercase tracking-architect text-accent">
+          Mekânında Gör
+        </p>
+        <h1 className="text-4xl font-light text-foreground sm:text-5xl">
+          Kendi mekânına <span className="font-semibold">beton dokunuş.</span>
+        </h1>
+        <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
+          Beğendiğin Stonova ürününü seç, odanın fotoğrafını WhatsApp'tan gönder —
+          ekibimiz ürünü senin mekânına yerleştirip görselini hazırlasın.
+          Tamamen ücretsiz.
+        </p>
+      </div>
+
+      {/* 1. Ürün seç */}
+      <div className="grid gap-8 lg:grid-cols-2">
+        <div>
+          <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+            1 · Stonova ürünü seç
+          </h2>
+          <div className="grid grid-cols-3 gap-3">
+            {PRODUCTS.map((p) => (
+              <button
+                key={p.id}
+                onClick={() => setProductId(p.id)}
+                className={`group relative overflow-hidden rounded-xl ring-2 transition-all ${
+                  productId === p.id ? "ring-foreground" : "ring-transparent hover:ring-border"
+                }`}
+              >
+                <div className="relative aspect-square">
+                  <Image src={p.thumb} alt={p.label} fill className="object-cover" />
+                </div>
+                <span className="block px-1 py-1.5 text-center text-[10px] font-medium leading-tight text-foreground">
+                  {p.label}
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* 2. Foto (opsiyonel önizleme) */}
+        <div>
+          <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+            2 · Mekânının fotoğrafı <span className="font-normal normal-case text-muted-foreground/70">(opsiyonel)</span>
+          </h2>
+          <button
+            onClick={() => fileRef.current?.click()}
+            className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-2xl border-2 border-dashed border-border bg-secondary/40 text-muted-foreground transition-colors hover:border-foreground"
+          >
+            {room ? (
+              <Image src={room} alt="Mekân" fill className="object-cover" />
+            ) : (
+              <span className="px-6 text-center text-sm">
+                Fotoğrafını burada görebilirsin
+                <br />
+                (salon, banyo, bahçe, lobi…)
+              </span>
+            )}
+          </button>
+          <input ref={fileRef} type="file" accept="image/*" onChange={onFile} className="hidden" />
+          {error && <p className="mt-2 text-xs text-red-500">{error}</p>}
+        </div>
+      </div>
+
+      {/* 3. WhatsApp'tan gönder */}
+      <div className="mt-10 rounded-2xl border border-border bg-secondary/40 p-6 sm:p-8">
+        <h2 className="text-lg font-medium text-foreground">
+          {selected ? `${selected.label} seçildi` : "Bir ürün seç"}
+        </h2>
+        <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
+          WhatsApp'a tıkla, sohbet açılınca <strong className="text-foreground">odanın fotoğrafını</strong> ekle ve gönder.
+          Ekibimiz ürünü mekânına yerleştirip görselini sana geri gönderir.
+        </p>
+        <a
+          href={`https://wa.me/${WA}?text=${waText}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 inline-flex items-center gap-2 rounded-full bg-foreground px-8 py-3.5 text-sm font-semibold text-background"
+        >
+          WhatsApp'tan Gönder
+        </a>
+      </div>
+
+      <div className="mt-16 border-t border-border pt-8">
+        <Link href="/" className="text-sm text-muted-foreground hover:text-foreground">
+          ← Ana sayfaya dön
+        </Link>
+      </div>
+    </main>
+  );
+}

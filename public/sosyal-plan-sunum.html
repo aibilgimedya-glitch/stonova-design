@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stonova Design — Sosyal Medya Planı</title>
+<style>
+  :root{
+    --bg:#e9e3d9; --card:#f6f2ec; --ink:#2b2724; --muted:#8a8076;
+    --line:#d8cfc2; --accent:#a9794a; --accent-soft:#bfa07e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    background:var(--bg); color:var(--ink);
+    -webkit-font-smoothing:antialiased; line-height:1.5;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:64px 28px 96px}
+
+  .hero{text-align:center;padding:40px 0 56px;border-bottom:1px solid var(--line);margin-bottom:56px}
+  .brand{font-size:13px;letter-spacing:.38em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  .hero h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(34px,5vw,56px);margin:18px 0 14px;letter-spacing:.01em}
+  .hero h1 b{font-weight:700}
+  .hero p{color:var(--muted);font-size:15px;max-width:560px;margin:0 auto}
+  .meta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .pill{background:var(--card);border:1px solid var(--line);border-radius:100px;padding:9px 18px;font-size:13px;color:var(--ink)}
+  .pill b{color:var(--accent)}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}.wrap{padding:40px 18px 64px}}
+
+  .post{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 40px -28px rgba(0,0,0,.45)}
+  .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:#ddd4c6}
+  .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+  .post:hover .ph img{transform:scale(1.045)}
+  .num{position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;background:rgba(20,18,16,.78);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;backdrop-filter:blur(4px)}
+  .date{position:absolute;right:14px;top:14px;background:rgba(246,242,236,.9);color:var(--ink);border-radius:100px;padding:6px 14px;font-size:12px;font-weight:600;backdrop-filter:blur(4px)}
+  .tag-new{position:absolute;left:14px;bottom:14px;background:var(--accent);color:#fff;border-radius:100px;padding:5px 13px;font-size:11px;font-weight:700;letter-spacing:.05em}
+
+  .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .kind{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-soft);font-weight:700}
+  .name{font-family:Georgia,serif;font-size:22px;font-weight:600}
+  .cap{font-size:15px;color:#403a34;line-height:1.7;white-space:pre-line}
+  .cta{font-size:13px;color:var(--accent);font-weight:600;border-left:2px solid var(--accent-soft);padding-left:10px}
+  .tags{margin-top:auto;font-size:11.5px;color:var(--muted);letter-spacing:.01em;border-top:1px solid var(--line);padding-top:13px}
+
+  .foot{text-align:center;margin-top:64px;padding-top:36px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  .foot b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="brand">Stonova Design</div>
+    <h1>Sosyal Medya <b>Planı</b></h1>
+    <p>Mekanın Cildi — 4 haftalık içerik takvimi. Beton yüzeylerin hikâyesi, iki günde bir.</p>
+    <div class="meta">
+      <span class="pill"><b>14</b> paylaşım</span>
+      <span class="pill">2 günde <b>1</b></span>
+      <span class="pill">23 Haz → 19 Tem</span>
+      <span class="pill">@stonovadesign</span>
+    </div>
+  </header>
+
+  <div class="grid">
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/cfp-01-frame-golden.jpg" alt="Concrete Frame Panel"><span class="num">1</span><span class="date">23 Haz · Pzt</span></div>
+      <div class="body">
+        <div class="kind">Ürün · Bahçe Duvarı</div>
+        <div class="name">Concrete Frame Panel</div>
+        <div class="cap">Aynı duvar, sabah başka, gün batımında bambaşka.
+
+Concrete Frame betonu bir ışık enstrümanına çeviriyor — her kaset çerçeve, güneş alçaldıkça kendi gölgesini çiziyor. Bahçenizin sınırı değil; ilk cümlesi.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonpanel #mimariyüzey #duvarpaneli #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/vc01-vertex-core-closeup.jpg" alt="Vertex Core doku"><span class="num">2</span><span class="date">25 Haz · Çar</span></div>
+      <div class="body">
+        <div class="kind">Doku · Close-up</div>
+        <div class="name">Vertex Core</div>
+        <div class="cap">Düz bir yüzey gölge yapmaz. Vertex Core yapar.
+
+Dört yönlü yıldız rölyefi, gün boyu yön değiştiren bir gölge senfonisi. Milimetrik döküm, elle hissedilen derinlik. Beton, sandığınızdan çok daha canlı.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonpanel #mimariyüzey #concretedesign #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/hotel/resepsiyon.jpg" alt="Otel resepsiyon"><span class="num">3</span><span class="date">27 Haz · Cum</span></div>
+      <div class="body">
+        <div class="kind">Referans · Otel Projesi</div>
+        <div class="name">Karşılama / Resepsiyon</div>
+        <div class="cap">Bir mekânı hatırlarsınız, çünkü sizi nasıl karşıladığını unutmazsınız.
+
+Boydan boya beton panel bir resepsiyon duvarı — sessiz ama iddialı. İlk izlenim, mekânın cildiyle başlar.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #oteltasarım #mimariyüzey #içmimari #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/wvp-01-wave-vertical-lifestyle.jpg" alt="Ripple Panel"><span class="num">4</span><span class="date">29 Haz · Paz</span></div>
+      <div class="body">
+        <div class="kind">Ürün · Duvar Paneli</div>
+        <div class="name">Ripple Panel</div>
+        <div class="cap">Suyun durağan bir anı, betona dökülmüş hali.
+
+Dikey dalga ritmi gündüz sakin akıyor, akşam ışığı düştüğünde dramatikleşiyor. Ripple, ışıkla nefes alan bir duvar.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonpanel #duvarpaneli #içmimari #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/fs-01-forma-sink-lifestyle.jpg" alt="Forma Sink lavabo"><span class="num">5</span><span class="date">1 Tem · Sal</span></div>
+      <div class="body">
+        <div class="kind">Ürün · Beton Lavabo</div>
+        <div class="name">Forma Sink</div>
+        <div class="cap">Bir lavabo, bir heykel olabilir mi? Forma Sink'e göre olabilir.
+
+Tek parça dökülmüş beton — eksiz, fazlasız, zamansız. Banyonuzun en sade, en güçlü cümlesi.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonlavabo #banyotasarım #içmimari #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/ip01-impera-lifestyle.jpg" alt="Impera Panel"><span class="num">6</span><span class="date">3 Tem · Per</span><span class="tag-new">YENİ ÜRÜN</span></div>
+      <div class="body">
+        <div class="kind">Ürün · Lansman</div>
+        <div class="name">Impera Panel</div>
+        <div class="cap">Yeni geldi: Impera. 🆕
+
+Yatay kaset bloklar, klasiğin ölçüsüyle modern bir duruş. Bahçe duvarında, cephede — düzeni seven gözler için yapıldı.</div>
+        <div class="cta">Projeniz için ölçü ve renk seçenekleri: DM / WhatsApp</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonpanel #duvarpaneli #mimariyüzey #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/leaf-01-botanic-closeup.jpg" alt="Flow Line doku"><span class="num">7</span><span class="date">5 Tem · Cmt</span></div>
+      <div class="body">
+        <div class="kind">Doku · Close-up</div>
+        <div class="name">Flow Line</div>
+        <div class="cap">Doğa hiçbir zaman düz çizgi çizmez.
+
+Flow Line de çizmiyor — yaprak dalı gibi akan organik bir rölyef. Yatak başucunda, sakinleştiren bir doku. Betonun en yumuşak hali.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonpanel #mimariyüzey #içmimari #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/mantar-01-okuma-kosesi.jpg" alt="Mantar sehpa"><span class="num">8</span><span class="date">7 Tem · Pzt</span></div>
+      <div class="body">
+        <div class="kind">Ürün · Beton Mobilya</div>
+        <div class="name">Mantar Beton Sehpa</div>
+        <div class="cap">Bir köşeyi okuma köşesi yapan şey, oradaki tek nesnedir.
+
+Mantar Sehpa — heykelsi formu, günlük dayanıklılığıyla o köşenin kalbi. Kahveniz onun üstünde daha iyi duruyor.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonmobilya #betonsehpa #içmimari #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/dp-01-diamond-plate-lifestyle.jpg" alt="Diamond Plate"><span class="num">9</span><span class="date">9 Tem · Çar</span></div>
+      <div class="body">
+        <div class="kind">Ürün · Duvar Paneli</div>
+        <div class="name">Diamond Plate</div>
+        <div class="cap">Ateşin karşısındaki duvar, ateş kadar canlı olmalı.
+
+Diamond Plate'in ince V-doku gridi şömine ışığında derinleşiyor, her alev oyununda yeniden çiziliyor. Teknik bir zarafet. 🔥</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonpanel #duvarpaneli #içmimari #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/hotel/lounge.jpg" alt="Otel lounge"><span class="num">10</span><span class="date">11 Tem · Cum</span></div>
+      <div class="body">
+        <div class="kind">Referans · Otel Projesi</div>
+        <div class="name">Lounge / Bekleme</div>
+        <div class="cap">Işığı bölmek, bir mekânı tasarlamaktır.
+
+Urban Grid perde günü süzüyor; ızgaradan geçen ışık-gölge yavaşça mekâna yayılıyor. Beklemek bile keyifli.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #oteltasarım #mimariyüzey #içmimari #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/rf-01-rolyef-fasetali-lifestyle.jpg" alt="Prism Panel"><span class="num">11</span><span class="date">13 Tem · Paz</span></div>
+      <div class="body">
+        <div class="kind">Ürün · Duvar Paneli</div>
+        <div class="name">Prism Panel</div>
+        <div class="cap">Minimal beton, maksimum derinlik.
+
+Prism'in katmanlı kabartması ışığı kırıyor, yüzeyi her açıdan farklı gösteriyor. Sade görünen, ama gözünüzü alamadığınız bir duvar.</div>
+        <div class="cta">Projeniz için ölçü ve renk seçenekleri: DM / WhatsApp</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonpanel #duvarpaneli #mimariyüzey #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/pg01-polygon-lifestyle.jpg" alt="Polygon zemin"><span class="num">12</span><span class="date">15 Tem · Sal</span></div>
+      <div class="body">
+        <div class="kind">Ürün · Beton Zemin</div>
+        <div class="name">Polygon Geometry</div>
+        <div class="cap">Bir bahçe yolu, sadece yürünen yer değildir.
+
+Polygon'un çokgen geometrisi golden hour'da uzun gölgeler düşürüyor — her adımda değişen bir zemin. Yürüdükçe fark edersiniz.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonzemin #bahçetasarım #mimariyüzey #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/catalog/ml01-monument-lion-lifestyle.jpg" alt="Monument Lion"><span class="num">13</span><span class="date">17 Tem · Per</span></div>
+      <div class="body">
+        <div class="kind">Ürün · Duvar Paneli</div>
+        <div class="name">Monument Lion</div>
+        <div class="cap">Bazı duvarlar bölme değil, anıttır.
+
+Monument Lion'un anıtsal ham taş dokusu bir odaya ağırlık ve sıcaklık katıyor. Heykelsi, doğal, zamana meydan okuyan.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #betonpanel #duvarpaneli #içmimari #Antalya</div>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="ph"><img src="products/atelier/atolye-saksi-demold.jpg" alt="Stonova atölye"><span class="num">14</span><span class="date">19 Tem · Cmt</span></div>
+      <div class="body">
+        <div class="kind">Marka · Arkasında Ne Var</div>
+        <div class="name">Stonova Atölyesi</div>
+        <div class="cap">Her yüzeyin bir doğum anı var.
+
+Kalıbın açıldığı, betonun ilk kez ışığı gördüğü an — Stonova atölyesi. Seri üretim değil, tek tek dökülen karakter. İşte bu yüzden hiçbiri tıpatıp aynı değil.</div>
+        <div class="tags">#StonovaDesign #MekanınCildi #elyapımı #betonpanel #mimari #Antalya</div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="foot">
+    <b>Stonova Design</b> · Mekanın Cildi · www.stonova.design<br>
+    Denge: 7 ürün lifestyle · 2 doku · 2 otel referansı · 1 lavabo · 1 marka — her postta gün içi 1 detay story + site linki önerilir.
+  </div>
+
+</div>
+</body>
+</html>

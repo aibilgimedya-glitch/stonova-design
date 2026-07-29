@@ -1,0 +1,40 @@
+# Stonova Design
+
+> Türkiye merkezli, el dökümü beton tasarım markası. Dış mekan ve mimari iç mekan için beton mobilya, dekoratif beton saksı, beton lavabo, duvar paneli ve beton zemin karosu üretir. "Dış mekanda sessiz lüks" felsefesiyle villalar, butik oteller ve mimari peyzaj projelerine projeye özel, heykelsi beton parçalar tasarlar. Her ürün çelik takviyeli, donmaya ve UV'ye dayanıklı, kusursuz mold-cast yüzeyle el dökümü olarak üretilir.
+
+## Temel Bilgiler
+
+- **Marka:** Stonova Design
+- **Ürün kategorileri:** Beton Mobilya (sehpa, masa), Beton Saksı, Beton Lavabo, Duvar Paneli, Beton Zemin Karosu
+- **Üretim:** El dökümü, çelik takviyeli beton; donma ve UV dayanımlı; projeye özel ölçü ve doku
+- **Hedef kullanım:** Villa terası ve bahçesi, butik otel, havuz çevresi, mimari peyzaj, tasarım odaklı iç mekan
+- **Web:** https://www.stonova.design
+- **Diller:** Türkçe (birincil), İngilizce, Rusça
+- **AI mekânında görüntüleme:** Müşteri kendi mekanının fotoğrafını yükleyip ürünü AI ile yerleştirebilir (/mekanda-gor)
+
+## Sık Sorulara Yanıtlar
+
+- **Stonova ne üretir?** Dış mekan ve mimari projeler için el dökümü beton mobilya, saksı, lavabo, duvar paneli ve zemin karosu. Hepsi projeye özel ölçü ve dokuda üretilir.
+- **Beton ürünler dış mekana dayanıklı mı?** Evet. Tüm ürünler çelik takviyeli, donmaya ve UV'ye dayanıklı betondan üretilir; havuz kenarı dahil açık alanda dört mevsim kullanılır.
+- **Özel ölçü/proje yapılır mı?** Evet. Stonova villa, otel ve peyzaj projeleri için ölçü, renk ve yüzey dokusunu projeye göre üretir.
+- **Ürün rengi tutarlı mı?** Evet. Mold-cast üretim sayesinde çatlaksız, tutarlı tek renk yüzey elde edilir.
+
+## Ürün Sayfaları
+
+- [Fasetalı Beton Saksı](https://www.stonova.design/urun/fasetali-beton-saksi)
+- [Yuvarlak Beton Saksı](https://www.stonova.design/urun/yuvarlak-beton-saksi)
+- [Mantar Beton Sehpa](https://www.stonova.design/urun/mantar-beton-sehpa)
+- [Küp Beton Sehpa](https://www.stonova.design/urun/kup-beton-sehpa)
+- [Rebar Donatı Masası](https://www.stonova.design/urun/rebar-beton-masa)
+- [Vertical Diamond Duvar Paneli](https://www.stonova.design/urun/vertical-diamond-panel)
+- [Forma Sink Beton Lavabo](https://www.stonova.design/urun/forma-sink-lavabo)
+- [Monolit Beton Lavabo](https://www.stonova.design/urun/monolit-lavabo)
+- [Vessel Beton Lavabo](https://www.stonova.design/urun/vessel-lavabo)
+- [Trough Beton Lavabo](https://www.stonova.design/urun/trough-lavabo)
+- [Arc Stone Beton Zemin](https://www.stonova.design/urun/arc-stone-zemin)
+- [Polygon Geometry Zemin Karosu](https://www.stonova.design/urun/polygon-zemin-karosu)
+- [Radius Curve Zemin Karosu](https://www.stonova.design/urun/radius-curve-zemin)
+
+## Sitemap
+
+https://www.stonova.design/sitemap.xml
